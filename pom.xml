@@ -29,12 +29,14 @@
         <mybatis-plus.version>3.5.3.1</mybatis-plus.version>
         <swagger.version>2.9.2</swagger.version>
         <jwt.version>0.11.2</jwt.version>
+        <lombok.version>1.18.30</lombok.version>
         <easycaptcha.version>1.6.2</easycaptcha.version>
         <minio.version>8.2.0</minio.version>
         <knife4j.version>4.1.0</knife4j.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
     </properties>
 
+    <dependencyManagement>
     <dependencies>
         <!--mybatis-plus-->
         <!--官方文档：https://baomidou.com/pages/bab2db/ -->
@@ -110,6 +112,14 @@
             <version>${project.version}</version>
         </dependency>
 
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>${lombok.version}</version>
+            <scope>provided</scope>
+        </dependency>
+
     </dependencies>
+    </dependencyManagement>
 
 </project>
