@@ -18,6 +18,6 @@ public class WebMvcConfiguration implements WebMvcConfigurer {
 
     @Override
     public void addFormatters(FormatterRegistry registry) {
-        registry.addConverter((Converter<?, ?>) stringToBaseEnumConverterFactory);
+        registry.addConverterFactory(stringToBaseEnumConverterFactory);
     }
 }
