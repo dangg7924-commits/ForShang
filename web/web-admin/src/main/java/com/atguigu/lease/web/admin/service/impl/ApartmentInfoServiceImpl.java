@@ -3,6 +3,7 @@ package com.atguigu.lease.web.admin.service.impl;
 import com.atguigu.lease.model.entity.ApartmentInfo;
 import com.atguigu.lease.web.admin.mapper.ApartmentInfoMapper;
 import com.atguigu.lease.web.admin.service.ApartmentInfoService;
+import com.atguigu.lease.web.admin.vo.apartment.ApartmentSubmitVo;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 
@@ -15,6 +16,10 @@ import org.springframework.stereotype.Service;
 public class ApartmentInfoServiceImpl extends ServiceImpl<ApartmentInfoMapper, ApartmentInfo>
         implements ApartmentInfoService {
 
+    @Override
+    public boolean saveOrUpdateApartmentInfo(ApartmentSubmitVo apartmentSubmitVo) {
+        return false;
+    }
 }
 
 
