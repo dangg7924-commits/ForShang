@@ -57,7 +57,8 @@ public class FileServiceImpl implements FileService {
 //        minioClient.uploadObject();
         minioClient.putObject(PutObjectArgs.builder()
                 .bucket(minioProperties.getBucketName())
-                .stream(file.getInputStream(), 0, file.getSize())
+//                .stream(file.getInputStream(), 0, file.getSize())
+                .stream(file.getInputStream(), file.getSize(), -1)
                 .object(objectName)
                 .contentType(file.getContentType())
                 .build()
