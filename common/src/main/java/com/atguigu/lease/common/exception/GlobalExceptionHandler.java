@@ -1,7 +1,8 @@
-package com.atguigu.lease.common.springmvc;
+package com.atguigu.lease.common.exception;
 
 import com.atguigu.lease.common.result.Result;
 import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 /**
@@ -17,6 +18,14 @@ public class GlobalExceptionHandler {
         //记录日志
         e.printStackTrace();
         return Result.fail();
+    }
+
+    @ExceptionHandler(LeaseException.class)
+    @ResponseBody
+    public Result error(LeaseException e) {
+        //记录日志
+        e.printStackTrace();
+        return Result.fail(e.getCode(), e.getMessage());
     }
 
 

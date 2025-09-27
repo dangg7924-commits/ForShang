@@ -35,3 +35,8 @@ minio:
   accessKey: minioadmin
   secretKey: minioadmin
   bucketName: lease
+
+#数据的打平处理
+springdoc:
+  default-flat-param-object: true
+

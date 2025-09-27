@@ -1,6 +1,7 @@
 package com.atguigu.lease.web.admin.service;
 
 import com.atguigu.lease.model.entity.ApartmentInfo;
+import com.atguigu.lease.model.enums.ReleaseStatus;
 import com.atguigu.lease.web.admin.vo.apartment.ApartmentDetailVo;
 import com.atguigu.lease.web.admin.vo.apartment.ApartmentItemVo;
 import com.atguigu.lease.web.admin.vo.apartment.ApartmentQueryVo;
@@ -16,5 +17,13 @@ import com.baomidou.mybatisplus.extension.service.IService;
 */
 public interface ApartmentInfoService extends IService<ApartmentInfo> {
 
-    boolean saveOrUpdateApartmentInfo(ApartmentSubmitVo apartmentSubmitVo);
+    void saveOrUpdateApartmentInfo(ApartmentSubmitVo apartmentSubmitVo);
+
+    IPage<ApartmentItemVo> pageApartmentItemByQuery(IPage<ApartmentItemVo> page, ApartmentQueryVo queryVo);
+
+    ApartmentDetailVo getDetailById(Long id);
+
+    void removeApartmentById(Long id);
+
+    void updateReleaseStatusById(Long id, ReleaseStatus status);
 }
