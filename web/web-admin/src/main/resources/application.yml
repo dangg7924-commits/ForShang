@@ -44,3 +44,9 @@ minio:
 springdoc:
   default-flat-param-object: true
 
+admin:
+  auth:
+    path-patterns:
+      include: /admin/**
+      exclude: /admin/login/**
+

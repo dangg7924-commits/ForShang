@@ -3,3 +3,10 @@
 #    accessKey: minioadmin
 #    secretKey: minioadmin
 #    bucketName: lease
+
+spring:
+  data:
+    redis:
+      host: 101.42.223.22
+      port: 6379
+      database: 0
